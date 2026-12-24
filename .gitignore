@@ -1,0 +1,11 @@
+*.elf
+*.img
+*.itb
+*.bin
+*.dtb
+__pycache__/
+/hunt
+/funnel
+/selftest
+/logs/
+/private/

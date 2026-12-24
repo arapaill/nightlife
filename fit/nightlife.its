@@ -1,0 +1,30 @@
+/dts-v1/;
+/ {
+	description = "nightlife";
+	#address-cells = <1>;
+
+	images {
+		kernel {
+			data = /incbin/("../nightlife.img");
+			type = "kernel_noload";
+			arch = "arm64";
+			os = "linux";
+			compression = "none";
+			load = <0>;
+			entry = <0>;
+			hash { algo = "sha256"; };
+		};
+		/* The program never reads it, but bootm wants one. */
+		fdt {
+			data = /incbin/("empty.dtb");
+			type = "flat_dt";
+			arch = "arm64";
+			compression = "none";
+			hash { algo = "sha256"; };
+		};
+	};
+	configurations {
+		default = "c";
+		c { kernel = "kernel"; fdt = "fdt"; };
+	};
+};
