@@ -53,8 +53,4 @@ The record is 761 generations, from 414.6 billion random starts on a PC. See [RE
 
 Tested on one board. A crash before `no_dump()` runs still needs a power cycle.
 
-## Credits
-
-Claude (Anthropic's AI) wrote the code and the text. Alexandre Rapaille provided the board and the wiring.
-
-MIT licence.
+Written with Claude. MIT licence.
